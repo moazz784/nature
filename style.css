@@ -214,3 +214,156 @@
         padding-top: 35px;
     }
 }
+.section-three{
+    width: 100%;
+    min-height: 120vh;
+    background-image: url(./photo/photo-five.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: space-evenly;
+    /* position: relative; */
+    /* position: relative; */
+}
+.ahmed img{
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+
+}
+.ahmed{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    padding-bottom: 55px;
+    /* position: absolute; */
+    /* top: -70px; */
+}
+ul{
+    list-style: none;
+}
+.ahmed ul li h1{
+    color: white;
+    font-family: "Roboto Slab", serif;
+    font-size: 30px;
+    font-weight: 400;
+    padding-bottom: 10px;
+}
+.ahmed ul li p{
+    color: white;
+    width: 250px;
+     font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    line-height: 22px;
+    padding-bottom: 12px;
+}
+.ahmed ul li button{
+     width: 157px;
+        height: 42px;
+        background-color: #3f4759;
+        color: white;
+        border: 0;
+        font-weight: 500;
+}
+.mohamed{
+    /* position: absolute; */
+    /* top: -40px; */
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    /* position: absolute; */
+    /* top: -70px; */
+    img{
+         width: 350px;
+    height: 350px;
+    object-fit: cover;
+    }
+    h1{
+color: white;
+    font-family: "Roboto Slab", serif;
+    font-size: 30px;
+    font-weight: 400;
+    padding-bottom: 10px;
+    }
+    p{
+color: white;
+    width: 250px;
+     font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    line-height: 22px;
+    padding-bottom: 12px;
+    }
+    button{
+        width: 157px;
+        height: 42px;
+        background-color: #3f4759;
+        color: white;
+        border: 0;
+        font-weight: 500;
+    }
+}
+.alsadeq{
+    display: flex;
+    flex-direction: column;
+}
+.alsadeq h1{
+    color: white;
+    font-family: "Roboto Slab", serif;
+    font-size: 30px;
+    font-weight: 400;
+    padding-bottom: 10px;
+}
+.alsadeq img{
+ width: 350px;
+    height: 350px;
+    object-fit: cover;
+}
+.alsadeq p{
+    color: white;
+    width: 250px;
+     font-family: "Open Sans", sans-serif;
+    font-size: 15px;
+    line-height: 22px;
+    padding-bottom: 12px;
+}
+.alsadeq button{
+     width: 157px;
+        height: 42px;
+        background-color: #3f4759;
+        color: white;
+        border: 0;
+        font-weight: 500;
+}
+@media screen and (max-width:767px) {
+    .section-three{
+        flex-direction: column;
+        justify-content: center;
+        min-height:150vh ;
+        gap:40px;
+        
+    }
+    .ahmed {
+        justify-content: center;
+        align-items: center;
+    }
+    .ahmed img{
+        max-width: 90%;
+    }
+    .mohamed{
+        justify-content: center;
+        align-items: center;
+    }
+    .mohamed img {
+        max-width: 90%;
+    }
+    .alsadeq{
+         justify-content: center;
+        align-items: center;
+        padding-bottom:40px;
+    }
+    .alsadeq img {
+        max-width: 90%;
+    }
+    
+}
